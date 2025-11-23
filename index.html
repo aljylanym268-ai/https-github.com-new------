@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
-  <title>الرَّحمن - القرآن الكريم والأذكار</title>
+  <title>الرَّحمَان - القرآن الكريم</title>
   <link rel="manifest" href="#"/>
   <meta name="theme-color" content="#2c3e50"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -920,198 +920,17 @@
       100% { transform: rotate(360deg); }
     }
     
-    /* تصميم الأذكار */
-    .azkar-container {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 15px;
-      max-width: 1200px;
-      margin: 0 auto;
-    }
-    
-    .azkar-card {
-      background: #f9f5eb;
-      border-radius: 8px;
-      padding: 18px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.08);
-      transition: transform 0.2s, box-shadow 0.2s;
-      cursor: pointer;
-      border: 1px solid #d4a76a;
-      position: relative;
-      overflow: hidden;
-      text-align: center;
-    }
-    
-    .azkar-card::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      right: 0;
-      width: 100%;
-      height: 5px;
-      background: linear-gradient(to right, #8b4513, #a0522d);
-    }
-    
-    .azkar-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 6px 12px rgba(0,0,0,0.12);
-      border-color: #8b4513;
-    }
-    
-    body.dark .azkar-card {
-      background: #2d2d2d;
-      border-color: #795548;
-    }
-    
-    body.dark .azkar-card::before {
-      background: linear-gradient(to right, #5d4037, #795548);
-    }
-    
-    body.dark .azkar-card:hover {
-      border-color: #d4a76a;
-    }
-    
-    .azkar-name {
-      font-size: 1.3em;
-      font-weight: bold;
-      color: #5d4037;
-      margin-bottom: 5px;
-    }
-    
-    body.dark .azkar-name {
-      color: #d4a76a;
-    }
-    
-    .counter-badge {
-      position: absolute;
-      top: -8px;
-      left: -8px;
-      background: #ff5722;
-      color: white;
-      border-radius: 50%;
-      width: 25px;
-      height: 25px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 12px;
-      font-weight: bold;
-    }
-    
-    .azkar-content {
-      display: none;
-      background: #fff;
-      padding: 25px;
-      border-radius: 15px;
-      margin-top: 20px;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-      direction: rtl;
-      line-height: 1.9;
-      font-size: 17px;
-      color: #222;
-      max-width: 900px;
-      margin: 0 auto;
-    }
-    
-    .azkar-content h3 {
-      color: #006633;
-      text-align: center;
-      margin-bottom: 20px;
-      font-size: 22px;
-      border-bottom: 2px solid #e0f0e9;
-      padding-bottom: 10px;
-    }
-    
-    .azkar-content p {
-      margin-bottom: 20px;
-      text-align: center;
-      font-weight: normal;
-      font-size: 18px;
-      color: #1a5d38;
-      padding: 10px;
-      border-radius: 10px;
-      background-color: #f0f8f4;
-      transition: all 0.3s ease;
-    }
-    
-    .azkar-content p:hover {
-      background-color: #e0f0e9;
-      transform: scale(1.01);
-    }
-    
-    /* نافذة عرض العداد */
-    .counter-modal {
-      display: none;
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background-color: rgba(0,0,0,0.5);
-      z-index: 2000;
-      align-items: center;
-      justify-content: center;
-    }
-    
-    .counter-content {
-      background: white;
-      padding: 30px;
-      border-radius: 15px;
-      width: 90%;
-      max-width: 500px;
-      text-align: center;
-      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
-    }
-    
-    .counter-content h3 {
-      color: #006633;
-      margin-bottom: 20px;
-    }
-    
-    .counter-list {
-      max-height: 300px;
-      overflow-y: auto;
-      margin-bottom: 20px;
-      text-align: right;
-    }
-    
-    .counter-item {
-      padding: 10px;
-      border-bottom: 1px solid #eee;
-      display: flex;
-      justify-content: space-between;
-    }
-    
-    .counter-item:last-child {
-      border-bottom: none;
-    }
-    
-    .close-counter {
-      background: linear-gradient(135deg, #008040, #006633);
-      color: white;
-      border: none;
-      padding: 10px 20px;
-      border-radius: 25px;
-      font-weight: bold;
-      cursor: pointer;
-      transition: all 0.3s ease;
-    }
-    
-    .close-counter:hover {
-      transform: scale(1.05);
-    }
-    
     /* Responsive */
     @media (max-width: 768px) {
       .prayer-grid {
         grid-template-columns: 1fr;
       }
       
-      .quran-container, .azkar-container {
+      .quran-container {
         grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
       }
       
-      .sura-card, .azkar-card {
+      .sura-card {
         padding: 15px;
       }
       
@@ -1169,7 +988,7 @@
 <body>
   <header>
     <button class="menu-toggle" onclick="toggleSidebar()">☰</button>
-    <div class="app-title">الرَّحمن</div>
+    <div class="app-title">الرَّحمَان</div>
     <button class="theme-btn" onclick="toggleDarkMode()">🌙</button>
   </header>
 
@@ -1177,7 +996,6 @@
 
   <div id="sidebar">
     <button onclick="selectMenuItem('quran')" class="active">القرآن الكريم</button>
-    <button onclick="selectMenuItem('azkar')">الأذكار</button>
     <button onclick="selectMenuItem('notes')">ملاحظاتي</button>
     <button onclick="selectMenuItem('prayer')">أوقات الصلاة</button>
     <button onclick="selectMenuItem('stats')">إحصائياتي</button>
@@ -1197,11 +1015,6 @@
         </button>
       </div>
     </div>
-    
-    <div class="sidebar-section">
-      <div class="sidebar-section-title">الأذكار</div>
-      <button onclick="showAzkarStats()">📊 إحصائيات الأذكار</button>
-    </div>
   </div>
 
   <main>
@@ -1220,15 +1033,6 @@
       <div class="tafseer-body" id="tafseerBody">
         <!-- سيتم تحميل التفسير هنا -->
       </div>
-    </div>
-  </div>
-
-  <!-- نافذة عرض العداد -->
-  <div class="counter-modal" id="counter-modal">
-    <div class="counter-content">
-      <h3>إحصائيات قراءة الأذكار</h3>
-      <div class="counter-list" id="counter-list"></div>
-      <button class="close-counter" id="close-counter">إغلاق</button>
     </div>
   </div>
 
@@ -1253,294 +1057,6 @@
   </div>
 
   <script>
-    // بيانات الأذكار
-    const azkarData = {
-      sabah: {
-        title: "أذكار الصباح (من بعد الفجر إلى قبل الظهر)",
-        text: [
-          "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذَا الْيَوْمِ وَخَيْرَ مَا بَعْدَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذَا الْيَوْمِ وَشَرِّ مَا بَعْدَهُ، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ.",
-          "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ."
-        ]
-      },
-      msaa: {
-        title: "أذكار المساء (من بعد العصر إلى قبل الفجر)",
-        text: [
-          "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ.",
-          "اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ."
-        ]
-      },
-      nom: {
-        title: "أذكار النوم",
-        text: [
-          "بِاسْمِكَ رَبِّي وَضَعْتُ جَنْبِي، وَبِكَ أَرْفَعُهُ، إِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ.",
-          "اللَّهُمَّ إِنَّكَ خَلَقْتَ نَفْسِي وَأَنْتَ تَوَفَّاهَا، لَكَ مَمَاتُهَا وَمَحْيَاهَا، إِنْ أَحْيَيْتَهَا فَاحْفَظْهَا، وَإِنْ أَمَتَّهَا فَاغْفِرْ لَهَا، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ."
-        ]
-      },
-      istiqaz: {
-        title: "أذكار الاستيقاظ",
-        text: [
-          "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ.",
-          "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ، رَبِّ اغْفِرْ لِي."
-        ]
-      },
-      baad_salat: {
-        title: "أذكار بعد الصلاة",
-        text: [
-          "أَسْتَغْفِرُ اللَّهَ (ثلاثاً) اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ، تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ.",
-          "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ."
-        ]
-      },
-      tasabih: {
-        title: "التسابيح",
-        text: [
-          "سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ (ثلاثاً وثلاثين مرة).",
-          "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ."
-        ]
-      },
-      doaa: {
-        title: "جوامع الدعاء",
-        text: [
-          "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ خَيْرِ مَا سَأَلَكَ مِنْهُ نَبِيُّكَ مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا اسْتَعَاذَكَ مِنْهُ نَبِيُّكَ مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَأَنْتَ الْمُسْتَعَانُ، وَعَلَيْكَ الْبَلَاغُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ.",
-          "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي، وَآمِنْ رَوْعَاتِي، وَاحْفَظْنِي مِنْ بَيْنِ يَدَيَّ، وَمِنْ خَلْفِي، وَعَنْ يَمِينِي، وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي."
-        ]
-      },
-      salat: {
-        title: "أذكار الصلاة",
-        text: [
-          "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، وَتَبَارَكَ اسْمُكَ، وَتَعَالَى جَدُّكَ، وَلَا إِلَهَ غَيْرُكَ.",
-          "اللَّهُمَّ بَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ، اللَّهُمَّ نَقِّنِي مِنْ خَطَايَايَ كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ، اللَّهُمَّ اغْسِلْنِي مِنْ خَطَايَايَ بِالثَّلْجِ وَالْمَاءِ وَالْبَرَدِ."
-        ]
-      },
-      quran: {
-        title: "الأدعية القرآنية",
-        text: [
-          "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ.",
-          "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً إِنَّكَ أَنْتَ الْوَهَّابُ."
-        ]
-      },
-      nabawi: {
-        title: "أدعية نبوية",
-        text: [
-          "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ.",
-          "اللَّهُمَّ رَحْمَتَكَ أَرْجُو فَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ، وَأَصْلِحْ لِي شَأْنِي كُلَّهُ لَا إِلَهَ إِلَّا أَنْتَ."
-        ]
-      },
-      mutfarqa: {
-        title: "أذكار متفرقة",
-        text: [
-          "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
-          "سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ."
-        ]
-      },
-      anbiya: {
-        title: "أدعية الأنبياء",
-        text: [
-          "رَبِّ اشْرَحْ لِي صَدْرِي، وَيَسِّرْ لِي أَمْرِي، وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي، يَفْقَهُوا قَوْلِي.",
-          "رَبَّنَا عَلَيْكَ تَوَكَّلْنَا وَإِلَيْكَ أَنَبْنَا وَإِلَيْكَ الْمَصِيرُ."
-        ]
-      },
-      masjid: {
-        title: "أذكار المسجد",
-        text: [
-          "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ.",
-          "أَعُوذُ بِاللَّهِ الْعَظِيمِ، وَبِوَجْهِهِ الْكَرِيمِ، وَسُلْطَانِهِ الْقَدِيمِ، مِنَ الشَّيْطَانِ الرَّجِيمِ."
-        ]
-      },
-      athan: {
-        title: "أذكار الآذان",
-        text: [
-          "اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ، وَالصَّلَاةِ الْقَائِمَةِ، آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ، وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ.",
-          "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، رَضِيتُ بِاللَّهِ رَبًّا، وَبِمُحَمَّدٍ رَسُولًا، وَبِالْإِسْلَامِ دِينًا."
-        ]
-      },
-      manzel: {
-        title: "أذكار المنزل",
-        text: [
-          "بِسْمِ اللَّهِ وَلَجْنَا، وَبِسْمِ اللَّهِ خَرَجْنَا، وَعَلَى رَبِّنَا تَوَكَّلْنَا.",
-          "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ هَذَا الْبَيْتِ، وَخَيْرَ أَهْلِهِ، وَخَيْرَ مَا فِيهِ، وَأَعُوذُ بِكَ مِنْ شَرِّهِ، وَشَرِّ أَهْلِهِ، وَشَرِّ مَا فِيهِ."
-        ]
-      },
-      wudu: {
-        title: "أذكار الوضوء",
-        text: [
-          "بِسْمِ اللَّهِ.",
-          "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ."
-        ]
-      },
-      ta3am: {
-        title: "أذكار الطعام",
-        text: [
-          "بِسْمِ اللَّهِ.",
-          "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا، وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ."
-        ]
-      },
-      khala: {
-        title: "أذكار الخلاء",
-        text: [
-          "بِسْمِ اللَّهِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبْثِ وَالْخَبَائِثِ.",
-          "غُفْرَانَكَ."
-        ]
-      },
-      safar: {
-        title: "أذكار السفر",
-        text: [
-          "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ، وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ.",
-          "اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى، اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا، وَاطْوِ عَنَّا بُعْدَهُ."
-        ]
-      },
-      roya: {
-        title: "أذكار الرؤيا",
-        text: [
-          "اللَّهُمَّ إِنِّي رَأَيْتُ رُؤْيَا، فَاصْرِفْهَا عَنِّي بِخَيْرٍ.",
-          "أَحْسَنَ اللَّهُ خَتْمَهَا، وَأَحْسَنَ بَالَهَا، وَجَعَلَهَا لِي خَيْرًا."
-        ]
-      },
-      khatm: {
-        title: "أذكار ختم القرآن",
-        text: [
-          "اللَّهُمَّ ارْحَمْنِي بِالْقُرْآنِ، وَاجْعَلْهُ لِي إِمَامًا وَنُورًا وَهُدًى وَرَحْمَةً، اللَّهُمَّ ذَكِّرْنِي مِنْهُ مَا نَسِيتُ، وَعَلِّمْنِي مِنْهُ مَا جَهِلْتُ، وَارْزُقْنِي تِلَاوَتَهُ آنَاءَ اللَّيْلِ وَأَطْرَافَ النَّهَارِ، وَاجْعَلْهُ لِي حُجَّةً يَا رَبَّ الْعَالَمِينَ."
-        ]
-      },
-      istikhara: {
-        title: "دعاء الاستخارة",
-        text: [
-          "اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ، فَإِنَّكَ تَقْدِرُ وَلَا أَقْدِرُ، وَتَعْلَمُ وَلَا أَعْلَمُ، وَأَنْتَ عَلَّامُ الْغُيُوبِ، اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ خَيْرٌ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي، فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي، ثُمَّ بَارِكْ لِي فِيهِ، وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي، فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ، وَاقْدُرْ لِي الْخَيْرَ حَيْثُ كَانَ، ثُمَّ أَرْضِنِي بِهِ."
-        ]
-      },
-      qunoot: {
-        title: "دعاء القنوت",
-        text: [
-          "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، إِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ."
-        ]
-      },
-      istisqa: {
-        title: "دعاء الاستسقاء",
-        text: [
-          "اللَّهُمَّ اسْقِنَا غَيْثًا مُغِيثًا مَرِيئًا مَرِيعًا نَافِعًا غَيْرَ ضَارٍّ، عَاجِلًا غَيْرَ آجِلٍ.",
-          "اللَّهُمَّ اسْقِ عِبَادَكَ وَبَهَائِمَكَ، وَانْشُرْ رَحْمَتَكَ، وَأَحْيِي بَلَدَكَ الْمَيْتَ."
-        ]
-      }
-    };
-
-    // تهيئة العدادات من localStorage
-    let azkarCounters = JSON.parse(localStorage.getItem('azkarCounters')) || {};
-    
-    // تحديث العلامات على بطاقات الأذكار
-    function updateAzkarBadges() {
-      Object.keys(azkarCounters).forEach(key => {
-        const badge = document.getElementById(`badge-${key}`);
-        if (badge) {
-          badge.textContent = azkarCounters[key];
-        }
-      });
-    }
-    
-    // عرض الأذكار
-    function loadAzkar() {
-      const content = document.getElementById("content");
-      
-      let html = `<h1 class="page-title">الأذكار والأدعية</h1>
-      <div class="azkar-container">`;
-      
-      Object.keys(azkarData).forEach(key => {
-        const azkar = azkarData[key];
-        html += `
-          <div class="azkar-card" onclick="showAzkar('${key}')">
-            <div class="counter-badge" id="badge-${key}">${azkarCounters[key] || 0}</div>
-            <div class="azkar-name">${azkar.title}</div>
-          </div>
-        `;
-      });
-      
-      html += `</div>`;
-      
-      content.innerHTML = html;
-      updateAzkarBadges();
-    }
-    
-    // عرض محتوى الذكر المحدد
-    function showAzkar(key) {
-      const azkar = azkarData[key];
-      if (!azkar) return;
-      
-      // زيادة العداد
-      if (!azkarCounters[key]) {
-        azkarCounters[key] = 0;
-      }
-      azkarCounters[key]++;
-      localStorage.setItem('azkarCounters', JSON.stringify(azkarCounters));
-      updateAzkarBadges();
-      
-      const content = document.getElementById("content");
-      
-      let html = `
-        <h1 class="page-title">${azkar.title}</h1>
-        <div class="azkar-content">
-          <div id="azkar-text"></div>
-          <button class="back-btn" onclick="loadAzkar()">العودة للقائمة</button>
-        </div>
-      `;
-      
-      content.innerHTML = html;
-      
-      const azkarText = document.getElementById("azkar-text");
-      azkarText.innerHTML = azkar.text.map(item => `<p>${item}</p>`).join('');
-      
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-    
-    // عرض إحصائيات الأذكار
-    function showAzkarStats() {
-      closeSidebar();
-      
-      const modal = document.getElementById('counter-modal');
-      const list = document.getElementById('counter-list');
-      
-      // تفريغ القائمة
-      list.innerHTML = '';
-      
-      // إضافة العناصر إلى القائمة
-      Object.keys(azkarCounters).forEach(key => {
-        if (azkarCounters[key] > 0) {
-          const item = document.createElement('div');
-          item.className = 'counter-item';
-          item.innerHTML = `
-            <span>${azkarData[key]?.title || key}</span>
-            <span>${azkarCounters[key]} مرة</span>
-          `;
-          list.appendChild(item);
-        }
-      });
-      
-      // إذا لم تكن هناك عدادات
-      if (list.children.length === 0) {
-        list.innerHTML = '<div class="counter-item">لم تقرأ أي أذكار بعد</div>';
-      }
-      
-      // عرض النافذة
-      modal.style.display = 'flex';
-    }
-    
-    // إغلاق نافذة العداد
-    document.getElementById('close-counter').addEventListener('click', () => {
-      document.getElementById('counter-modal').style.display = 'none';
-    });
-    
-    // إغلاق النافذة عند النقر خارجها
-    window.addEventListener('click', (e) => {
-      const modal = document.getElementById('counter-modal');
-      if (e.target === modal) {
-        modal.style.display = 'none';
-      }
-    });
-    
-    // تهيئة العلامات عند تحميل الصفحة
-    updateAzkarBadges();
-    
-    // =================================================================
-    // الكود الأصلي لتطبيق الرَّحمَان (مع تعديلات بسيطة)
-    // =================================================================
-    
     // المتغيرات العامة
     let currentSuraId = null;
     let currentAyaNumber = null;
@@ -1562,8 +1078,16 @@
         document.querySelector('.theme-btn').innerHTML = '☀️';
       }
       
+      // تسجيل Service Worker لـ PWA
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('service-worker.js').catch(() => {});
+      }
+      
       // تحميل القرآن عند البدء
       loadQuran();
+      
+      // تحديث التحية
+      updateGreeting();
       
       // التعامل مع أحداث الصوت
       setupAudioEvents();
@@ -1630,7 +1154,6 @@
       event.target.classList.add('active');
       
       if (page === "quran") loadQuran();
-      else if (page === "azkar") loadAzkar();
       else if (page === "notes") showNotes();
       else if (page === "prayer") showPrayerTimes();
       else if (page === "stats") showStats();
@@ -1643,6 +1166,26 @@
       
       const themeBtn = document.querySelector('.theme-btn');
       themeBtn.innerHTML = isDark ? '☀️' : '🌙';
+    }
+    
+    function updateGreeting() {
+      const now = new Date();
+      const hour = now.getHours();
+      let greetingText = "مرحبًا";
+      
+      if (hour >= 5 && hour < 12) {
+        greetingText = "صباح النور";
+      } else if (hour >= 12 && hour < 18) {
+        greetingText = "مساء الخير";
+      } else {
+        greetingText = "مساء النور";
+      }
+      
+      // نقوم بتحديث التحية في الهيدر
+      const greetingElement = document.querySelector('.app-title');
+      if (greetingElement) {
+        greetingElement.textContent = "الرَّحمَان";
+      }
     }
     
     // --- القرآن الكريم ---
@@ -2516,4 +2059,5 @@
       content.innerHTML = html;
     }
   </script>
+</body>
 </html>
